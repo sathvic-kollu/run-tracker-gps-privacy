@@ -21,72 +21,101 @@
 </head>
 <body>
 <h1>Privacy Policy — Run Walk Plan: GPS Run Tracker</h1>
-<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 13 October 2026</p>
+<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 10 December 2026</p>
 
-<p class="note">Short version: there is no account and no server of ours. Your runs, routes, profile and step counts stay on
-your phone. Ads are shown by Google AdMob (and Unity Ads through AdMob), which use device identifiers as described below
-and ask for your consent where the law requires it. Buying “Remove ads” turns all ads off.</p>
+<p class="note">Short version: there is no account and no server of ours. Your runs, routes and profile stay on your phone.
+Ads are shown by Google AdMob, and Unity Ads may fill some of them through AdMob mediation. These ad providers collect
+device and usage data as described in section 3, and the app asks for your consent where the law requires it.
+Buying “Remove ads” turns all ads off.</p>
 
 <h2>1. What the app stores on your phone</h2>
 <table>
   <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
-  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route — only while a run you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. Never sent to us. No location is collected when no run is active.</td></tr>
-  <tr><td>Run history (date, time, distance, duration, pace, calories, route, route picture)</td><td>Your history, totals and plan progress.</td><td>On your phone only.</td></tr>
+  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route, only while a run or walk you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. The app never sends it to us or to anyone else. No location is recorded when no run is active.</td></tr>
+  <tr><td>Run history (date, time, distance, duration, pace, calorie estimate, route, route picture)</td><td>Your history, totals and plan progress.</td><td>On your phone only.</td></tr>
   <tr><td>Profile: gender, height, weight, training level, units</td><td>Calorie estimates and plan choice.</td><td>On your phone only.</td></tr>
-  <tr><td>Step count (optional, off until you switch it on)</td><td>Daily step counter using the phone’s step sensor (“Physical activity” permission).</td><td>On your phone only.</td></tr>
-  <tr><td>Reminder days and time, language, voice settings</td><td>Your settings.</td><td>On your phone only.</td></tr>
+  <tr><td>Reminder days and time, language, voice and auto-pause settings</td><td>Your settings.</td><td>On your phone only.</td></tr>
 </table>
-<p>The app does not upload any of this, has no analytics or crash-reporting SDK, and does not use Firebase. Voice coaching uses the
-text-to-speech engine already on your phone. Android device backup is turned off for this app’s data.</p>
+<p>The app has no step counter and does not read the “Physical activity” sensor or any health service. It does not upload
+any of the data above, has no analytics or crash-reporting SDK of its own, and does not use Firebase. Voice coaching uses
+the text-to-speech engine already on your phone. Android cloud backup and device-to-device transfer are turned off for
+this app’s data.</p>
 
 <h2>2. Map tiles</h2>
 <p>Maps are drawn with the open-source MapLibre library using map tiles from <a href="https://openfreemap.org">OpenFreeMap</a>
-(© OpenStreetMap contributors). To show a map, your phone downloads the tiles for the area on screen; like any web request
-this reveals your IP address and the requested map area to the tile server. Your route and location are not sent with these requests.</p>
+(© OpenStreetMap contributors). To show a map, your phone downloads the tiles for the area on screen. Like any web request,
+this reveals your IP address and the requested map area to the tile server. Your recorded route is not sent with these
+requests, and the tile server does not receive an advertising ID or any other identifier from the app.</p>
 
 <h2>3. Advertising</h2>
-<p>If you have not bought “Remove ads”, the app shows ads from <strong>Google AdMob</strong>, and Unity Ads may fill some of them through
-AdMob mediation. These providers may collect and process device and usage data — such as the advertising ID, IP address,
-device model, app interactions with ads and approximate location derived from the IP address — to serve, measure and
-personalise ads and to prevent fraud. In the EEA, UK and Switzerland, and where US state law requires it, the app asks for your
-consent with Google’s consent message before any ad is requested; you can change your choice at any time in
-<em>Me → Ad privacy choices</em>. You can also reset or delete your advertising ID in Android settings.</p>
-<p>Ads never appear on the screen of an active run. Provider policies:
+<p>If you have not bought “Remove ads”, the app shows ads from <strong>Google AdMob</strong>, and <strong>Unity Ads</strong>
+may fill some of them through AdMob mediation. These providers’ SDKs run inside the app and collect, and share with their
+partners, the following data to serve, measure and personalise ads, for analytics, to keep the ads working and to
+prevent fraud:</p>
+<ul>
+  <li>approximate location derived from your IP address;</li>
+  <li>device or other identifiers, such as the advertising ID, the app set ID and identifiers the ad SDK creates;</li>
+  <li>interactions with ads and app usage times;</li>
+  <li>purchase history as described by Unity for its SDK;</li>
+  <li>diagnostics and crash information about the ad SDK and the device (for example device model and OS version).</li>
+</ul>
+<p>This data is sent over encrypted (HTTPS) connections. The app itself does not give the ad providers your GPS route,
+your run history or your profile.</p>
+<p>In the EEA, the UK and Switzerland, and where US state law requires it, the app shows Google’s consent message before
+any ad is requested. When that applies, you can change your choice at any time in <em>Me → Ad privacy choices</em>. You
+can also reset or delete your advertising ID in Android settings. Ads never appear on the screen of an active run.
+Provider policies:
 <a href="https://policies.google.com/technologies/partner-sites">Google</a>,
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>.</p>
 
 <h2>4. Purchases</h2>
-<p>“Remove ads” is a one-time purchase handled by Google Play (or Samsung Galaxy Store). The store processes your payment; the app
-only receives whether you own the purchase. We never see your payment details.</p>
+<p>“Remove ads” is a one-time purchase handled by Google Play (or Samsung Galaxy Store for the Galaxy Store version). The
+store processes your payment; the app only learns whether you own the purchase. We never see your payment details.</p>
 
-<h2>5. Permissions</h2>
+<h2>5. Sharing, export and feedback you start</h2>
+<ul>
+  <li><strong>Share</strong> sends a short summary of a finished run (distance, time, pace) and, if you choose, a picture of
+  its route map to the app you pick. The route picture shows where you ran.</li>
+  <li><strong>Export GPX</strong> saves the route of a finished run as a GPX file to the place you pick.</li>
+  <li><strong>Feedback</strong> opens your own email app with a message to contact@zoopet.in that contains the app version
+  and Android version. Nothing is sent until you press Send.</li>
+</ul>
+<p>The app transfers nothing in these cases by itself; what happens next is up to you and the app or service you choose.</p>
+
+<h2>6. Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Used for</th></tr>
-  <tr><td>Location (precise / approximate)</td><td>Recording the route of a run you start. Not used in the background otherwise.</td></tr>
-  <tr><td>Foreground service (location, health)</td><td>Keeping an active run or the optional step counter going with the screen off; a notification is always shown.</td></tr>
-  <tr><td>Physical activity</td><td>Optional step counter.</td></tr>
-  <tr><td>Notifications</td><td>Run progress, workout reminders you set, step counter.</td></tr>
+  <tr><td>Location (precise / approximate)</td><td>Recording the route of a run you start. Only asked for after an explanation, only “while using the app”. The app never asks for background location.</td></tr>
+  <tr><td>Foreground service (location)</td><td>Keeping an active run recording with the screen off. A notification with pause/resume is shown the whole time.</td></tr>
+  <tr><td>Notifications</td><td>Run progress and the workout reminders you set.</td></tr>
   <tr><td>Internet / network state</td><td>Map tiles and ads.</td></tr>
-  <tr><td>Run at startup</td><td>Restoring your reminder and step counter after a reboot.</td></tr>
+  <tr><td>Run at startup</td><td>Restoring your workout reminder after the phone restarts.</td></tr>
   <tr><td>Wake lock</td><td>Keeping interval timing and voice cues on time during an active run.</td></tr>
+  <tr><td>Advertising ID</td><td>Used by the ad SDKs as described in section 3.</td></tr>
 </table>
+<p>The app does not use the camera, microphone, contacts, storage, “Physical activity” or body-sensor permissions.</p>
 
-<h2>6. Your choices and deleting data</h2>
+<h2>7. Your choices and deleting data</h2>
 <ul>
-  <li><em>Me → Reset progress</em> deletes your run history, plan progress and step data from the phone.</li>
+  <li><em>Me → Delete all data</em> deletes your workouts, routes, route pictures, plan progress and profile (gender,
+  height, weight) from the phone after you confirm. Your settings and purchases are kept. It is not available during an
+  active run.</li>
   <li>Uninstalling the app deletes everything it stored.</li>
   <li>You can revoke any permission in Android settings; runs then record time but not route or distance.</li>
-  <li>Because we hold no data about you on any server, there is nothing for us to export or delete on request — but you can still write to us.</li>
+  <li>We hold no data about you on any server, so there is nothing for us to export or delete on request. Data held by
+  the ad providers is managed through their controls linked in section 3, your advertising ID settings and
+  <em>Ad privacy choices</em>. You can still write to us with any question.</li>
 </ul>
 
-<h2>7. Children</h2>
-<p>The app is a general-audience fitness app and is not directed at children under 13 (or the minimum age in your country).</p>
+<h2>8. Age</h2>
+<p>The app is intended for adults (18 and over). It is not directed at children, and we do not knowingly collect data from
+children.</p>
 
-<h2>8. Health note</h2>
+<h2>9. Health note</h2>
 <p>The training plans are general fitness guidance, not medical advice. Check with a doctor before starting a new exercise
 programme, especially if you have a health condition. Calorie and distance figures are estimates.</p>
 
-<h2>9. Changes and contact</h2>
+<h2>10. Changes and contact</h2>
 <p>We will update this page if the app’s data practices change and show the new effective date above.
 Questions: <a href="mailto:contact@zoopet.in">contact@zoopet.in</a>.</p>
 </body>
