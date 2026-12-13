@@ -21,19 +21,18 @@
 </head>
 <body>
 <h1>Privacy Policy — Run Walk Plan: GPS Run Tracker</h1>
-<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 13 October 2026</p>
+<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 12 December 2026</p>
 
-<p class="note">Short version: there is no account and no server of ours. Your runs, routes, profile and step counts stay on
+<p class="note">Short version: there is no account and no server of ours. Your runs, routes and profile stay on
 your phone. Ads are shown by Google AdMob (and Unity Ads through AdMob), which use device identifiers as described below
 and ask for your consent where the law requires it. Buying “Remove ads” turns all ads off.</p>
 
 <h2>1. What the app stores on your phone</h2>
 <table>
   <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
-  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route — only while a run you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. Never sent to us. No location is collected when no run is active.</td></tr>
+  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route — only while a run you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. Never sent to us. The position itself comes from Google Play services location on your phone, which Google provides under its own privacy policy. No location is collected when no run is active.</td></tr>
   <tr><td>Run history (date, time, distance, duration, pace, calories, route, route picture)</td><td>Your history, totals and plan progress.</td><td>On your phone only.</td></tr>
   <tr><td>Profile: gender, height, weight, training level, units</td><td>Calorie estimates and plan choice.</td><td>On your phone only.</td></tr>
-  <tr><td>Step count (optional, off until you switch it on)</td><td>Daily step counter using the phone’s step sensor (“Physical activity” permission).</td><td>On your phone only.</td></tr>
   <tr><td>Reminder days and time, language, voice settings</td><td>Your settings.</td><td>On your phone only.</td></tr>
 </table>
 <p>The app does not upload any of this, has no analytics or crash-reporting SDK, and does not use Firebase. Voice coaching uses the
@@ -63,17 +62,16 @@ only receives whether you own the purchase. We never see your payment details.</
 <table>
   <tr><th>Permission</th><th>Used for</th></tr>
   <tr><td>Location (precise / approximate)</td><td>Recording the route of a run you start. Not used in the background otherwise.</td></tr>
-  <tr><td>Foreground service (location, health)</td><td>Keeping an active run or the optional step counter going with the screen off; a notification is always shown.</td></tr>
-  <tr><td>Physical activity</td><td>Optional step counter.</td></tr>
-  <tr><td>Notifications</td><td>Run progress, workout reminders you set, step counter.</td></tr>
+  <tr><td>Foreground service (location)</td><td>Keeping an active run going with the screen off; a notification is always shown.</td></tr>
+  <tr><td>Notifications</td><td>Run progress and workout reminders you set.</td></tr>
   <tr><td>Internet / network state</td><td>Map tiles and ads.</td></tr>
-  <tr><td>Run at startup</td><td>Restoring your reminder and step counter after a reboot.</td></tr>
+  <tr><td>Run at startup</td><td>Restoring your workout reminders after a reboot.</td></tr>
   <tr><td>Wake lock</td><td>Keeping interval timing and voice cues on time during an active run.</td></tr>
 </table>
 
 <h2>6. Your choices and deleting data</h2>
 <ul>
-  <li><em>Me → Reset progress</em> deletes your run history, plan progress and step data from the phone.</li>
+  <li><em>Me → Reset progress</em> deletes your run history and plan progress from the phone.</li>
   <li>Uninstalling the app deletes everything it stored.</li>
   <li>You can revoke any permission in Android settings; runs then record time but not route or distance.</li>
   <li>Because we hold no data about you on any server, there is nothing for us to export or delete on request — but you can still write to us.</li>
