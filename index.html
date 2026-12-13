@@ -21,7 +21,7 @@
 </head>
 <body>
 <h1>Privacy Policy — Run Walk Plan: GPS Run Tracker</h1>
-<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 12 December 2026</p>
+<p class="meta">Android app <code>app.runtracker.gpsrunning</code> · Publisher: Zoopet · Effective 13 December 2026</p>
 
 <p class="note">Short version: there is no account and no server of ours. Your runs, routes and profile stay on
 your phone. Ads are shown by Google AdMob (and Unity Ads through AdMob), which use device identifiers as described below
@@ -30,7 +30,7 @@ and ask for your consent where the law requires it. Buying “Remove ads” turn
 <h2>1. What the app stores on your phone</h2>
 <table>
   <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
-  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route — only while a run you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. Never sent to us. The position itself comes from Google Play services location on your phone, which Google provides under its own privacy policy. No location is collected when no run is active.</td></tr>
+  <tr><td>Precise or approximate location (GPS)</td><td>Measure distance and pace and draw your route — only while a run you started is in progress, including with the screen off.</td><td>Saved with that run on your phone only. Never sent to us. Showing a map downloads tiles for the area on screen (see section 2). The position itself comes from Google Play services location on your phone, which Google provides under its own privacy policy. No location is collected when no run is active.</td></tr>
   <tr><td>Run history (date, time, distance, duration, pace, calories, route, route picture)</td><td>Your history, totals and plan progress.</td><td>On your phone only.</td></tr>
   <tr><td>Profile: gender, height, weight, training level, units</td><td>Calorie estimates and plan choice.</td><td>On your phone only.</td></tr>
   <tr><td>Reminder days and time, language, voice settings</td><td>Your settings.</td><td>On your phone only.</td></tr>
@@ -41,7 +41,7 @@ text-to-speech engine already on your phone. Android device backup is turned off
 <h2>2. Map tiles</h2>
 <p>Maps are drawn with the open-source MapLibre library using map tiles from <a href="https://openfreemap.org">OpenFreeMap</a>
 (© OpenStreetMap contributors). To show a map, your phone downloads the tiles for the area on screen; like any web request
-this reveals your IP address and the requested map area to the tile server. Your route and location are not sent with these requests.</p>
+this reveals your IP address and the requested map area to the tile server. Your saved route is not sent with these requests. While a map follows a run, though, the tiles requested are the ones around your current position, so the tile server can infer the area you are in (roughly a few city blocks). Opening a saved run likewise downloads the tiles around that route. The app uses these requests only to draw the map and does not store them.</p>
 
 <h2>3. Advertising</h2>
 <p>If you have not bought “Remove ads”, the app shows ads from <strong>Google AdMob</strong>, and Unity Ads may fill some of them through
